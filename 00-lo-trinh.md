@@ -9,18 +9,19 @@
 
 | # | Chủ đề | Thư mục | Trạng thái |
 |---|--------|---------|------------|
-| 01 | Giới thiệu Redis - Tại sao cần Redis? | `01-gioi-thieu-redis/` | ⬜ Chưa học |
-| 02 | Cài đặt và cấu hình Redis | `02-cai-dat-va-cau-hinh/` | ⬜ Chưa học |
-| 03 | Kiểu dữ liệu cơ bản (String, List, Set, Hash, Sorted Set) | `03-kieu-du-lieu-co-ban/` | ⬜ Chưa học |
-| 04 | Kiểu dữ liệu nâng cao (HyperLogLog, Bitmap, Stream, Geospatial) | `04-kieu-du-lieu-nang-cao/` | ⬜ Chưa học |
-| 05 | Persistence (RDB, AOF) - Lưu trữ dữ liệu bền vững | `05-persistence/` | ⬜ Chưa học |
-| 06 | Pub/Sub - Hệ thống messaging | `06-pub-sub/` | ⬜ Chưa học |
-| 07 | Transaction và Lua Script | `07-transaction-va-lua-script/` | ⬜ Chưa học |
-| 08 | Cache Strategies - Chiến lược caching | `08-cache-strategies/` | ⬜ Chưa học |
-| 09 | Redis trong thực tế (Session, Rate Limiting, Leaderboard...) | `09-redis-trong-thuc-te/` | ⬜ Chưa học |
-| 10 | Replication và Sentinel - Tính sẵn sàng cao | `10-replication-va-sentinel/` | ⬜ Chưa học |
-| 11 | Redis Cluster - Phân tán dữ liệu | `11-redis-cluster/` | ⬜ Chưa học |
-| 12 | Performance và Best Practices | `12-performance-va-best-practices/` | ⬜ Chưa học |
+| 01 | Giới thiệu Redis - Tại sao cần Redis? | `01-gioi-thieu-redis/` | ✅ Đã học |
+| 02 | Cài đặt và cấu hình Redis | `02-cai-dat-va-cau-hinh/` | ✅ Đã học |
+| 03 | Kiểu dữ liệu cơ bản (String, List, Set, Hash, Sorted Set) | `03-kieu-du-lieu-co-ban/` | ✅ Đã học |
+| 04 | Kiểu dữ liệu nâng cao (HyperLogLog, Bitmap, Stream, Geospatial) | `04-kieu-du-lieu-nang-cao/` | ✅ Đã học |
+| 05 | Key Management và Expiration | `05-key-management-expiration/` | ⬜ Chưa học |
+| 06 | Persistence (RDB, AOF) - Lưu trữ dữ liệu bền vững | `06-persistence/` | ⬜ Chưa học |
+| 07 | Pub/Sub - Hệ thống messaging | `07-pub-sub/` | ⬜ Chưa học |
+| 08 | Transaction và Lua Script | `08-transaction-va-lua-script/` | ⬜ Chưa học |
+| 09 | Cache Strategies - Chiến lược caching | `09-cache-strategies/` | ⬜ Chưa học |
+| 10 | Redis trong thực tế (Session, Rate Limiting, Leaderboard...) | `10-redis-trong-thuc-te/` | ⬜ Chưa học |
+| 11 | Replication và Sentinel - Tính sẵn sàng cao | `11-replication-va-sentinel/` | ⬜ Chưa học |
+| 12 | Redis Cluster - Phân tán dữ liệu | `12-redis-cluster/` | ⬜ Chưa học |
+| 13 | Performance và Best Practices | `13-performance-va-best-practices/` | ⬜ Chưa học |
 
 ---
 
