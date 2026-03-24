@@ -13,7 +13,7 @@
 | 02 | Cài đặt và cấu hình Redis | `02-cai-dat-va-cau-hinh/` | ✅ Đã học |
 | 03 | Kiểu dữ liệu cơ bản (String, List, Set, Hash, Sorted Set) | `03-kieu-du-lieu-co-ban/` | ✅ Đã học |
 | 04 | Kiểu dữ liệu nâng cao (HyperLogLog, Bitmap, Stream, Geospatial) | `04-kieu-du-lieu-nang-cao/` | ✅ Đã học |
-| 05 | Key Management và Expiration | `05-key-management-expiration/` | ⬜ Chưa học |
+| 05 | Key Management và Expiration | `05-key-management-expiration/` | ✅ Đã học |
 | 06 | Persistence (RDB, AOF) - Lưu trữ dữ liệu bền vững | `06-persistence/` | ⬜ Chưa học |
 | 07 | Pub/Sub - Hệ thống messaging | `07-pub-sub/` | ⬜ Chưa học |
 | 08 | Transaction và Lua Script | `08-transaction-va-lua-script/` | ⬜ Chưa học |
