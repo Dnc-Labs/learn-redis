@@ -14,7 +14,7 @@
 | 03 | Kiểu dữ liệu cơ bản (String, List, Set, Hash, Sorted Set) | `03-kieu-du-lieu-co-ban/` | ✅ Đã học |
 | 04 | Kiểu dữ liệu nâng cao (HyperLogLog, Bitmap, Stream, Geospatial) | `04-kieu-du-lieu-nang-cao/` | ✅ Đã học |
 | 05 | Key Management và Expiration | `05-key-management-expiration/` | ✅ Đã học |
-| 06 | Persistence (RDB, AOF) - Lưu trữ dữ liệu bền vững | `06-persistence/` | ⬜ Chưa học |
+| 06 | Persistence (RDB, AOF) - Lưu trữ dữ liệu bền vững | `06-persistence/` | ✅ Đã học |
 | 07 | Pub/Sub - Hệ thống messaging | `07-pub-sub/` | ⬜ Chưa học |
 | 08 | Transaction và Lua Script | `08-transaction-va-lua-script/` | ⬜ Chưa học |
 | 09 | Cache Strategies - Chiến lược caching | `09-cache-strategies/` | ⬜ Chưa học |
