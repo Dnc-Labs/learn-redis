@@ -16,7 +16,7 @@
 | 05 | Key Management và Expiration | `05-key-management-expiration/` | ✅ Đã học |
 | 06 | Persistence (RDB, AOF) - Lưu trữ dữ liệu bền vững | `06-persistence/` | ✅ Đã học |
 | 07 | Pub/Sub - Hệ thống messaging | `07-pub-sub/` | ✅ Đã học |
-| 08 | Transaction và Lua Script | `08-transaction-va-lua-script/` | ⬜ Chưa học |
+| 08 | Transaction và Lua Script | `08-transaction-va-lua-script/` | ✅ Đã học |
 | 09 | Cache Strategies - Chiến lược caching | `09-cache-strategies/` | ⬜ Chưa học |
 | 10 | Redis trong thực tế (Session, Rate Limiting, Leaderboard...) | `10-redis-trong-thuc-te/` | ⬜ Chưa học |
 | 11 | Replication và Sentinel - Tính sẵn sàng cao | `11-replication-va-sentinel/` | ⬜ Chưa học |
