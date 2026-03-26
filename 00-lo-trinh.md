@@ -19,7 +19,7 @@
 | 08 | Transaction và Lua Script | `08-transaction-va-lua-script/` | ✅ Đã học |
 | 09 | Cache Strategies - Chiến lược caching | `09-cache-strategies/` | ✅ Đã học |
 | 10 | Redis trong thực tế (Session, Rate Limiting, Leaderboard...) | `10-redis-trong-thuc-te/` | ✅ Đã học |
-| 11 | Replication và Sentinel - Tính sẵn sàng cao | `11-replication-va-sentinel/` | ⬜ Chưa học |
+| 11 | Replication và Sentinel - Tính sẵn sàng cao | `11-replication-va-sentinel/` | ✅ Đã học |
 | 12 | Redis Cluster - Phân tán dữ liệu | `12-redis-cluster/` | ⬜ Chưa học |
 | 13 | Performance và Best Practices | `13-performance-va-best-practices/` | ⬜ Chưa học |
 
