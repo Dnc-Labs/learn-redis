@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -d */)",
+      "Bash(mv \"11-redis-cluster/\" \"12-redis-cluster-temp/\")",
+      "Bash(mv \"11-replication-va-sentinel/\" \"11-replication-va-sentinel-ok/\")",
+      "Bash(mv \"12-performance-va-best-practices/\" \"13-performance-va-best-practices/\")",
+      "Bash(mv \"12-redis-cluster-temp/\" \"12-redis-cluster/\")",
+      "Bash(mv \"11-replication-va-sentinel-ok/\" \"11-replication-va-sentinel/\")"
+    ]
+  }
+}
